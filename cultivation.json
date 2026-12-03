@@ -6,9 +6,9 @@
   },
   "records": {
     "2026-12-02": {
-      "status": "success",
+      "status": "broken",
       "note": "",
-      "updatedAt": "2026-12-03T06:37:58.439Z"
+      "updatedAt": "2026-12-03T12:24:10.400Z"
     },
     "2026-12-01": {
       "status": "success",
