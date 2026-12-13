@@ -83,6 +83,12 @@
       "status": "success",
       "note": "",
       "updatedAt": "2026-12-12T22:44:34.922Z"
+    },
+    "2026-12-14": {
+      "status": "broken",
+      "note": "",
+      "updatedAt": "2026-12-13T23:29:21.920Z",
+      "brokenAt": "2026-12-13T23:29:19.000Z"
     }
   }
 }
