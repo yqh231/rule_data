@@ -151,6 +151,12 @@
       "status": "success",
       "note": "",
       "updatedAt": "2026-12-26T15:06:38.000Z"
+    },
+    "2026-12-27": {
+      "status": "broken",
+      "note": "",
+      "updatedAt": "2026-12-27T08:37:20.618Z",
+      "brokenAt": "2026-12-27T08:37:18.000Z"
     }
   }
 }
