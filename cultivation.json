@@ -182,6 +182,12 @@
       "status": "success",
       "note": "",
       "updatedAt": "2027-01-01T05:55:11.569Z"
+    },
+    "2027-01-02": {
+      "status": "broken",
+      "note": "",
+      "updatedAt": "2027-01-02T01:40:47.841Z",
+      "brokenAt": "2027-01-02T01:40:45.000Z"
     }
   }
 }
